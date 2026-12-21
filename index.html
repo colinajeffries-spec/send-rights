@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SEND children need better support. Not fewer legal rights.</title>
-<meta name="description" content="Sign the petition to protect the legal right to support for children with SEND. It closes on 14 October.">
+<meta name="description" content="Protect the legal right to support for children with SEND. Tell your MP what the reforms would mean, and see what your council's plan says.">
 <meta property="og:title" content="SEND children need better support. Not fewer legal rights.">
-<meta property="og:description" content="Sign the petition before it closes on 14 October. It takes two minutes.">
+<meta property="og:description" content="Tell your MP what the reforms would mean for the children you know. It takes five minutes.">
 <meta property="og:url" content="https://sendrights.co.uk/">
 <meta property="og:image" content="https://sendrights.co.uk/og-home.png">
 <meta property="og:image:width" content="1200">
@@ -56,17 +56,15 @@ footer p{margin:6px 0 0}
   <hr class="rule">
   <p class="lede">The Government wants to replace most children's legally binding support plans with plans written by their school. A school promise is not an enforceable legal right.</p>
 
-  <section class="cta" id="open">
-    <h2>Sign the petition</h2>
-    <p class="days" id="days"></p>
-    <a class="btn" href="https://petition.parliament.uk/petitions/764268" target="_blank" rel="noopener">Sign it now</a>
-    <p class="small">It takes two minutes. You must click the link in the confirmation email, or your signature does not count.</p>
+  <section class="cta">
+    <h2>Tell your MP</h2>
+    <p class="small" style="margin:8px 0 18px">Tell your MP, in your own words, what these reforms would mean for the children you know. It takes five minutes.</p>
+    <a class="btn" href="/mp">Email your MP</a>
   </section>
 
   <section class="next">
-    <h3 id="nextHead">Then tell your MP</h3>
-    <p id="nextBody">Tell your MP, in your own words, what these reforms would mean for the children you know. It takes five minutes.</p>
-    <p style="margin:14px 0 0"><a class="btn" href="/mp">Email your MP</a></p>
+    <h3>What has your council promised the Government?</h3>
+    <p>Every council has written a SEND reform plan. Some set targets to cut assessments, plans and appeals. <a href="/plans" style="color:var(--plum-text);font-weight:700">See what your council's plan says</a>.</p>
   </section>
 
   <section class="next" style="border-left-color:var(--teal);margin-top:20px">
@@ -82,29 +80,11 @@ footer p{margin:6px 0 0}
   </section>
 
   <footer>
-    <p class="closes" id="closes">Closes 14 October</p>
-    <p><a href="https://petition.parliament.uk/petitions/764268" target="_blank" rel="noopener">petition.parliament.uk/petitions/764268</a></p>
-    <p>Please sign it, then tell someone else.</p>
+    <p class="closes">The petition has closed</p>
+    <p>Thank you to everyone who signed. The argument now moves to Parliament, and your MP needs to hear from you.</p>
+    <p><a href="https://petition.parliament.uk/petitions/764268" target="_blank" rel="noopener">See the petition</a></p>
   </footer>
 </main>
-<script>
-(function(){
-  // Petition closes at the end of 14 October 2026, UK time.
-  var close = new Date("2026-10-14T23:59:59+01:00");
-  var now = new Date();
-  var ms = close - now;
-  var d = document.getElementById("days");
-  if (ms > 0) {
-    var days = Math.ceil(ms / 86400000);
-    d.textContent = days === 1 ? "Last day to sign." : days + " days left to sign.";
-  } else {
-    document.getElementById("open").hidden = true;
-    document.getElementById("closes").textContent = "The petition has closed";
-    document.getElementById("nextHead").textContent = "Now tell your MP";
-    document.getElementById("nextBody").textContent = "Thank you to everyone who signed. The argument now moves to Parliament. Tell your MP, in your own words, what these reforms would mean for the children you know. It takes five minutes.";
-  }
-})();
-</script>
 <script data-goatcounter="https://sendrights.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
